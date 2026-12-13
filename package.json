@@ -1,0 +1,32 @@
+{
+  "name": "codealpha-project-management-tool",
+  "version": "1.0.0",
+  "description": "TaskFlow – Project Management System (CodeAlpha Full Stack Development Internship Task 3)",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "server": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "start": "npm --prefix server start",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test"
+  },
+  "keywords": [
+    "project-management",
+    "kanban",
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "codealpha"
+  ],
+  "author": "Tunikipati Srinidhi",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "dependencies": {
+    "codealpha-ecommerce-store": "file:.."
+  }
+}
